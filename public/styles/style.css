@@ -1,0 +1,86 @@
+.header-container {
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+  align-items: baseline;
+  background-color: #111844;
+}
+
+body {
+  margin: 0;
+
+}
+
+a {
+  text-decoration: none;
+  color: #EAE0CF;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+}
+
+h1 {
+  color: #4B5694
+}
+
+/* css for table layout*/
+.col-1 {
+  background-color: #F1E2D1;
+  width: 25%;
+  padding: 15px;
+}
+
+.col-2 {
+  background-color: #DCC3AA;
+  width: 25%;
+  padding: 15px;
+}
+
+.col-3 {
+  background-color: #995F2F;
+  width: 50%;
+  padding: 15px;
+}
+
+/* css for display layout*/
+.aln{
+  display: inline-block;
+}
+.p-1 {
+  background-color: #F1E2D1;
+  width: 25%;
+  padding: 15px;
+}
+
+.p-2 {
+  background-color: #DCC3AA;
+  width: 25%;
+  padding: 15px;
+}
+
+.p-3 {
+  background-color: #995F2F;
+  width: 43.3%;
+  padding: 15px;
+}
+
+/*css for float*/
+.f-1 {
+  float: left;
+  background-color: #F1E2D1;
+  width: 25%;
+  padding: 15px;
+}
+
+.f-2 {
+  float: left;
+  background-color: #DCC3AA;
+  width: 25%;
+  padding: 15px;
+}
+
+.f-3 {
+  float: left;
+  background-color: #995F2F;
+  width: 43.8%;
+  padding: 15px;
+}
